@@ -1,0 +1,145 @@
+{% extends 'main/layout.html' %}
+
+{% block title %}О породе Мейн-кун{% endblock %}
+
+{% block content %}
+{% load static %}
+
+<style>
+    /* Корректируем выравнивание для родительских flex-контейнеров */
+    main, .main-wrapper, body > div.d-flex {
+        align-items: flex-start !important;
+    }
+    /* Сбрасываем лишние верхние отступы */
+    .content-wrapper {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+    }
+</style>
+
+<div class="container-fluid mt-0 pt-2 px-3 px-md-4">
+    <div class="row g-4">
+
+        <!-- ЛЕВАЯ СТОРОНА: Основной контент -->
+        <div class="col-xl-8 col-12">
+            <div class="p-4 bg-white rounded-3 shadow-sm">
+                <h1 class="display-6 fw-bold text-dark mb-3">О породе</h1>
+                <p class="lead text-muted mb-4">
+                    Мейн-кун: Нежная сила и тайны кошачьих великанов. Порода, которая прочно удерживает статус одной из самых популярных и узнаваемых в мире.
+                </p>
+                <p>
+                    Эти животные ломают стереотипы о том, какими должны быть домашние кошки. Сочетание суровой внешности лесного хищника с абсолютно бесконфликтным, дружелюбным характером превратило их в настоящих звезд интернета и любимцев миллионов семей.
+                </p>
+
+                <hr class="my-4">
+
+                <h3 class="text-primary h5 mb-3">🌎 История происхождения: Мифы и реальность</h3>
+                <p>Название породы дословно переводится как «мэнский енот». Долгое время вокруг появления этих гигантов ходили удивительные легенды:</p>
+                <div class="card mb-3 bg-light border-0">
+                    <div class="card-body py-2 px-3">
+                        <ul class="mb-0 text-secondary" style="font-size: 0.95rem;">
+                            <li class="mb-1"><strong>Миф о енотах:</strong> Скрещивание кошки и енота (генетически невозможно).</li>
+                            <li><strong>Королевский след:</strong> Ангорские кошки Марии-Антуанетты, сбежавшие в США.</li>
+                        </ul>
+                    </div>
+                </div>
+                <p><strong>Что говорит наука?</strong> Это аборигенная порода. Суровый климат штата Мэн заставил природу провести жесткий отбор: выживали самые крупные особи.</p>
+
+                <h3 class="text-primary h5 mt-4 mb-3">🦁 Особенности внешности</h3>
+                <ul>
+                    <li><strong>Размер:</strong> Самцы весят до 12 кг, длина превышает 1 метр.</li>
+                    <li><strong>Лапы:</strong> Огромные «снегоступы» с пучками шерсти между пальцев.</li>
+                    <li><strong>Уши:</strong> Высокие, с фирменными «рысьими» кисточками.</li>
+                </ul>
+
+                <h3 class="text-primary h5 mt-4 mb-3">🧠 Характер: Кошачий интеллигент</h3>
+                <div class="table-responsive">
+                    <table class="table table-sm table-bordered table-striped align-middle mt-2" style="font-size: 0.9rem;">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Параметр</th>
+                                <th>Описание характеристики</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Интеллект</strong></td><td>Высокий. Понимают интонации.</td></tr>
+                            <tr><td><strong>К детям</strong></td><td>Прекрасное. Абсолютно лишены агрессии.</td></tr>
+                            <tr><td><strong>Одиночество</strong></td><td>Переносят плохо. Нужна компания.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="mt-4">
+                    <button class="btn btn-danger px-4">Узнать больше об уходе</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ПРАВАЯ СТОРОНА: Факты и Фотогалерея -->
+        <div class="col-xl-4 col-12">
+            <div class="p-2">
+
+                <h2 class="h5 mb-3 text-dark fw-bold border-bottom pb-2">🔥 Интересные факты</h2>
+
+                <div class="card mb-2 border-start border-primary border-4 shadow-sm border-top-0 border-end-0 border-bottom-0">
+                    <div class="card-body p-2 px-3">
+                        <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">1. Умеют разговаривать</h6>
+                        <small class="text-muted" style="font-size: 0.85rem;">Вместо «мяу» они нежно курлыкают и выводят трели.</small>
+                    </div>
+                </div>
+
+                <div class="card mb-2 border-start border-primary border-4 shadow-sm border-top-0 border-end-0 border-bottom-0">
+                    <div class="card-body p-2 px-3">
+                        <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">2. Обожают воду</h6>
+                        <small class="text-muted" style="font-size: 0.85rem;">Играют со струей из-под крана и любят купаться.</small>
+                    </div>
+                </div>
+
+                <div class="card mb-4 border-start border-primary border-4 shadow-sm border-top-0 border-end-0 border-bottom-0">
+                    <div class="card-body p-2 px-3">
+                        <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">3. Вечные дети</h6>
+                        <small class="text-muted" style="font-size: 0.85rem;">Растут очень медленно, формируясь только к 3–5 годам.</small>
+                    </div>
+                </div>
+
+                <h2 class="h5 mb-3 text-dark fw-bold border-bottom pb-2">📸 Галерея породы</h2>
+
+                <div class="row g-2">
+                    <div class="col-6">
+                        <div class="bg-white p-1 rounded shadow-sm">
+                            <img src="{% static 'main/img/Unknown.jpg' %}" alt="Мейн-кун 1" class="img-fluid rounded" style="object-fit: cover; height: 140px; width: 100%;">
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="bg-white p-1 rounded shadow-sm">
+                            <img src="{% static 'main/img/1.jpg' %}" alt="Мейн-кун 2" class="img-fluid rounded" style="object-fit: cover; height: 140px; width: 100%;">
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="bg-white p-1 rounded shadow-sm">
+                            <img src="{% static 'main/img/2.jpg' %}" alt="Мейн-кун 3" class="img-fluid rounded" style="object-fit: cover; height: 140px; width: 100%;">
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="bg-white p-1 rounded shadow-sm">
+                            <img src="{% static 'main/img/3.jpg' %}" alt="Мейн-кун 4" class="img-fluid rounded" style="object-fit: cover; height: 140px; width: 100%;">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // Находим родительский блок для сброса вертикального флекс-выравнивания
+        const contentContainer = document.querySelector('.container-fluid').parentElement;
+        if (contentContainer) {
+            contentContainer.style.display = 'block';
+        }
+    });
+</script>
+{% endblock %}
